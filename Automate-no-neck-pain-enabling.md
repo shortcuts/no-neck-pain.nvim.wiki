@@ -18,7 +18,7 @@ vim.api.nvim_create_autocmd({ "VimEnter" }, {
 })
 ```
 
-### [`dashboard-nvim`](https://github.com/glepnir/dashboard-nvim)
+### With [`dashboard-nvim`](https://github.com/glepnir/dashboard-nvim) support
 
 ```lua
 vim.api.nvim_create_augroup("OnVimEnter", { clear = true })
