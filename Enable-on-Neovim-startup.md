@@ -1,9 +1,6 @@
-This section provides snippet on how to enable the plugin automatically.
+Snippets below allow you to enable the plugin when entering in Neovim.
 
-> **Note**:
-> Make sure to `require` no-neck-pain **before** adding the below snippet.
-
-### When entering nvim: `VimEnter`
+> ⚠️ `VimEnter` hooks are used by other plugins (e.g. [`nvim-tree`](https://github.com/nvim-tree/nvim-tree.lua), [`dashboard-nvim`](https://github.com/glepnir/dashboard-nvim)). If you don't see the one you are using in this list, please [open an issue to request it](https://github.com/shortcuts/no-neck-pain.nvim/issues/new?assignees=&labels=&template=Feature_request.md)
 
 ```lua
 vim.api.nvim_create_augroup("OnVimEnter", { clear = true })
