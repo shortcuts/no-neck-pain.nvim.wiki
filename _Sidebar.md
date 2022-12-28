@@ -1,3 +1,17 @@
-- Home
-- Enable on Neovim startup
-- Showcase
+- [Home](https://github.com/shortcuts/no-neck-pain.nvim/wiki)
+- [Enable the plugin when Neovim starts](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Enable-the-plugin-when-Neovim-starts)
+  - [With `dashboard-nvim` support](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Enable-on-Neovim-startup#with-dashboard-nvim-support)
+- [Showcase](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase)
+  - [Default configuration](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#default-configuration-with-splitvsplit-showcase)
+  - [Side buffers options](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#side-buffers-options)
+    - [Single side padding](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#single-side-padding)
+      - [Left padding only](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#left-padding-only)
+      - [Right padding only](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#right-padding-only)
+    - [Side buffer as scratch pad](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#side-buffer-as-scratch-pad)
+    - [Custom background color](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#custom-background-color)
+      - [Common to both buffers](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#common-to-both-buffers)
+      - [Scoped to each buffer](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#scoped-to-each-buffer)
+    - [Window layout support](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#window-layout-support)
+      - [Split](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#split)
+      - [Vertical split](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#vertical-split)
+      - [Resize/Small window](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#resize--small-window)
