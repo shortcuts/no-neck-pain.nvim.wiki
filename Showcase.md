@@ -62,7 +62,7 @@ _[GIF demo](https://i.imgur.com/zYhBx0U.gif)_
 
 ### Side buffer as scratch pad
 
-> 💡 The side buffers the plugin creates a completely usable buffers, you can write inside them to take notes or do whatever you want!
+> 💡 The plugin creates completely usable buffers, you can write inside them to take notes or do whatever you want!
 
 <div align="center">
 
