@@ -1,25 +1,210 @@
 <div align="center">
 
-### Default configuration with split/vsplit showcase
+## Default configuration with split/vsplit showcase
 
 ![Preview](https://user-images.githubusercontent.com/20689156/208265904-e0b510a8-350a-45d8-8e87-6321ee36c65d.gif)
 
-### Selective padding
+</div>
 
-| Value | Preview |
-|---------|---------|
-| `buffers.right = false` | ![Preview](https://i.imgur.com/usykPP2.gif) |
-| `buffers.left = false` | ![Preview](https://i.imgur.com/zYhBx0U.gif) |
+***
 
-### Theme
+## Side buffers options
 
-|`colorCode`|Preview|
-|---------|---------|
-| Default (theme `rose-pine-moon`) | <img alt="Screenshot 2022-12-17 at 22 21 12" src="https://user-images.githubusercontent.com/20689156/208266394-9c0fdb16-3ce8-4c33-8970-46ffb4583f9d.png"> |
-| With `rose-pine-moon` | <img alt="Screenshot 2022-12-17 at 22 23 37" src="https://user-images.githubusercontent.com/20689156/208266451-c368b843-6cea-4bb8-8127-e5397cc9edb7.png"> |
-| With arbitrary value (`#2a273f`) | <img alt="Screenshot 2022-12-17 at 22 39 09" src="https://user-images.githubusercontent.com/20689156/208266937-7c2f99d9-85b0-4e1e-b8d8-5ecd349c892f.png"> |
+### Single side padding
 
-### Window resize support
+<div align="center">
 
-![Preview](https://i.imgur.com/xxfMuOq.gif)
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Left padding only
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        right = {
+            enabled = false,
+	},
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 18 49 49" src="https://user-images.githubusercontent.com/20689156/209852460-3c99b596-4524-487c-9efb-b0de5712d6ff.png">
+
+_[GIF demo](https://i.imgur.com/usykPP2.gif)_
+
+</td></tr><tr><td width="400px" valign="center">
+
+#### Right padding only
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        left = {
+            enabled = false,
+	},
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 18 53 50" src="https://user-images.githubusercontent.com/20689156/209852876-b6537b28-3eac-473d-bce4-252345e29e40.png">
+
+_[GIF demo](https://i.imgur.com/zYhBx0U.gif)_
+
+</td></tr></tbody></table>
+
+</div>
+
+***
+
+### Side buffer as scratch pad
+
+> 💡 The side buffers the plugin creates a completely usable buffers, you can write inside them to take notes or do whatever you want!
+
+<div align="center">
+
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Snippet
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        backgroundColor = "#2a273f",
+        textColor = "#ffffff",
+        bo = {
+            modifiable = true,
+        },
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 25 55" src="https://user-images.githubusercontent.com/20689156/209856457-77f5b170-aa0b-4fa9-b268-afa28dd97fc9.png">
+
+</td></tr></tbody></table>
+
+</div>
+
+***
+
+### Custom background color
+
+> 💡 The `backgroundColor` option accepts hexadecimal color codes starting with a `#`, but also popular theme names, you can find an exhaustive list [on the README](https://github.com/shortcuts/no-neck-pain.nvim#configuration) or in Neovim `:h NoNeckPain.bufferOptions`. Want to add your theme to the list? [open an issue](https://github.com/shortcuts/no-neck-pain.nvim/issues/new?assignees=&labels=&template=Feature_request.md)
+
+<div align="center">
+
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Common to both buffers
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        backgroundColor = "catppuccin-frappe",
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 02 18" src="https://user-images.githubusercontent.com/20689156/209853804-7b4ac111-81dd-4182-a06e-aefd74f63226.png">
+
+</td></tr><tr><td width="400px" valign="center">
+
+#### Scoped to each buffer
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        left = {
+            backgroundColor = "catppuccin-frappe",
+	},
+        right = {
+	    backgroundColor = "tokyonight-moon",
+        }
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 08 17" src="https://user-images.githubusercontent.com/20689156/209854477-9eb22b0f-62a0-4031-9824-2db0e6aa9716.png">
+
+</td></tr></tbody></table>
+
+</div>
+
+***
+
+### Window layout support
+
+<div align="center">
+
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Split
+
+Side buffers are left in place when opening a split or help window
+
+_snippet used for the screenshot_
+
+```lua
+require("no-neck-pain").setup({
+    width = 80,
+    buffers = {
+        backgroundColor = "#2a273f",
+        right = {
+            enabled = false,
+        }
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 17 59" src="https://user-images.githubusercontent.com/20689156/209855417-e9ef7b2b-59c5-4a65-a1ea-40619b94cc7a.png">
+
+</td></tr><tr><td width="400px" valign="center">
+
+#### Vertical split
+
+Side buffers are killed when opening a vertical split, reopened when only one window is remaining
+
+_snippet used for the screenshot_
+
+```lua
+require("no-neck-pain").setup({
+    width = 80,
+    buffers = {
+        backgroundColor = "#2a273f",
+        right = {
+            enabled = false,
+        }
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 21 35" src="https://user-images.githubusercontent.com/20689156/209855813-221efce9-8a29-4a2e-a684-558793379615.png">
+
+</td></tr><tr><td width="400px" valign="center">
+
+#### Resize / small window
+
+Works out of the box when resizing your terminal, opening tmux panes, having multiple small windows, etc.
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 19 15 09" src="https://user-images.githubusercontent.com/20689156/209855121-315edf57-f755-43f4-beab-eecaa2938e49.png">
+
+_[GIF demo](https://i.imgur.com/xxfMuOq.gif)_
+
+</td></tr></tbody></table>
+
 </div>
