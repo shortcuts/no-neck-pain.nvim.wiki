@@ -141,6 +141,50 @@ require("no-neck-pain").setup({
 
 ***
 
+### Blend background color
+
+> 💡 If a `backgroundColor` is not provided, we will blend the background color of your current theme.
+
+<div align="center">
+
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Darken
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        blend = -0.2,
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 22 41 25" src="https://user-images.githubusercontent.com/20689156/209875176-9384e121-be11-4396-b5a6-773d3e238285.png">
+
+</td></tr><tr><td width="400px" valign="center">
+
+#### Brighten
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        blend = 0.3,
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2022-12-28 at 22 42 26" src="https://user-images.githubusercontent.com/20689156/209875269-72d4b364-8856-463a-9387-7577669e7505.png">
+
+</td></tr></tbody></table>
+
+</div>
+
+***
+
 ### Window layout support
 
 <div align="center">
