@@ -1,0 +1,3 @@
+- Home
+- Enable on Neovim startup
+- Showcase
