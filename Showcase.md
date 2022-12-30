@@ -75,9 +75,6 @@ require("no-neck-pain").setup({
     buffers = {
         backgroundColor = "#2a273f",
         textColor = "#ffffff",
-        bo = {
-            modifiable = true,
-        },
     },
 })
 ```
