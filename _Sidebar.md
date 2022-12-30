@@ -1,6 +1,4 @@
 - [Home](https://github.com/shortcuts/no-neck-pain.nvim/wiki)
-- [Enable the plugin when Neovim starts](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Enable-the-plugin-when-Neovim-starts)
-  - [With `dashboard-nvim` support](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Enable-on-Neovim-startup#with-dashboard-nvim-support)
 - [Showcase](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase)
   - [Default configuration](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#default-configuration-with-splitvsplit-showcase)
   - [Side buffers options](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#side-buffers-options)
