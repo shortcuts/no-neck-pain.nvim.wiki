@@ -62,7 +62,7 @@ _[GIF demo](https://i.imgur.com/zYhBx0U.gif)_
 
 ### Side buffer as scratch pad
 
-> 💡 The plugin creates completely usable buffers, you can write inside them to take notes or do whatever you want!
+> 💡 The plugin provides a built-in way to leverage the buffers as scratch pads, with auto-saving features!
 
 <div align="center">
 
@@ -77,11 +77,26 @@ require("no-neck-pain").setup({
         textColor = "#ffffff",
     },
 })
+require("no-neck-pain").setup({
+    buffers = {
+        scratchPad = {
+            -- set to `false` to
+            -- disable auto-saving
+            enabled = true,
+            -- set to `nil` to default 
+            -- to current working directory
+            location = "~/Documents/",
+        },
+        bo = {
+            filetype = "md"
+        },
+    },
+})
 ```
 
 </td><td align="center" width="600px">
 
-<img width="1280" alt="Screenshot 2022-12-28 at 19 25 55" src="https://user-images.githubusercontent.com/20689156/209856457-77f5b170-aa0b-4fa9-b268-afa28dd97fc9.png">
+<img width="1280" alt="Screenshot 2023-01-14 at 22 47 26" src="https://user-images.githubusercontent.com/20689156/212498498-06c9eb57-8521-4792-86d4-f057e99607e8.png">
 
 </td></tr></tbody></table>
 
