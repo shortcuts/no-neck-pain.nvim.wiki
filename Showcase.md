@@ -229,7 +229,7 @@ require("no-neck-pain").setup({
 
 #### Vertical split
 
-Side buffers are killed when opening a vertical split, reopened when only one window is remaining
+If there's not enough remaining space, side buffers are killed when opening a vertical split, reopened when there's enough space.
 
 _snippet used for the screenshot_
 
@@ -237,17 +237,15 @@ _snippet used for the screenshot_
 require("no-neck-pain").setup({
     width = 80,
     buffers = {
-        backgroundColor = "#2a273f",
-        right = {
-            enabled = false,
-        }
+        backgroundColor = "onedark",
+        blend = -0.1,
     },
 })
 ```
 
 </td><td align="center" width="600px">
 
-<img width="1280" alt="Screenshot 2022-12-28 at 19 21 35" src="https://user-images.githubusercontent.com/20689156/209855813-221efce9-8a29-4a2e-a684-558793379615.png">
+<img width="1280" alt="Screenshot 2023-01-19 at 23 44 11" src="https://user-images.githubusercontent.com/20689156/213578802-fc7b9248-36c5-4fbd-be62-dca53d8f4102.png">
 
 </td></tr><tr><td width="400px" valign="center">
 
