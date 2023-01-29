@@ -197,13 +197,13 @@ require("no-neck-pain").setup({
 
 ***
 
-### Window layout support
+## Window layout support
 
 <div align="center">
 
 <table width="100%"><tbody><tr><td width="400px" valign="center">
 
-#### Split
+### Split
 
 Side buffers are left in place when opening a split or help window
 
@@ -213,23 +213,29 @@ _snippet used for the screenshot_
 require("no-neck-pain").setup({
     width = 80,
     buffers = {
-        backgroundColor = "#2a273f",
-        right = {
-            enabled = false,
-        }
+        backgroundColor = "onedark",
+        blend = -0.1,
+        scratchPad = {
+            enabled = true,
+            fileName = "notes",
+            location = "~/",
+        },
+        bo = {
+            filetype = "md",
+        },
     },
 })
 ```
 
 </td><td align="center" width="600px">
 
-<img width="1280" alt="Screenshot 2022-12-28 at 19 17 59" src="https://user-images.githubusercontent.com/20689156/209855417-e9ef7b2b-59c5-4a65-a1ea-40619b94cc7a.png">
+<img width="1280" alt="Screenshot 2023-01-29 at 17 02 49" src="https://user-images.githubusercontent.com/20689156/215338843-302abdd9-e7fe-408c-b78c-d9d3ff709a6c.png">
 
 </td></tr><tr><td width="400px" valign="center">
 
-#### Vertical split
+### Vertical split
 
-If there's not enough remaining space, side buffers are killed when opening a vertical split, reopened when there's enough space.
+> 💡 If there's enough space, side buffers are resized after opening a vsplit, otherwise, they are killed and automatically reopened when possible.
 
 _snippet used for the screenshot_
 
@@ -239,17 +245,25 @@ require("no-neck-pain").setup({
     buffers = {
         backgroundColor = "onedark",
         blend = -0.1,
+        scratchPad = {
+            enabled = true,
+            fileName = "notes",
+            location = "~/",
+        },
+        bo = {
+            filetype = "md",
+        },
     },
 })
 ```
 
 </td><td align="center" width="600px">
 
-<img width="1280" alt="Screenshot 2023-01-19 at 23 44 11" src="https://user-images.githubusercontent.com/20689156/213578802-fc7b9248-36c5-4fbd-be62-dca53d8f4102.png">
+<img width="1280" alt="Screenshot 2023-01-29 at 17 05 41" src="https://user-images.githubusercontent.com/20689156/215338988-5de09784-d09a-4f65-8efc-960a4a73deac.png">
 
 </td></tr><tr><td width="400px" valign="center">
 
-#### Resize / small window
+### Resize / small window
 
 Works out of the box when resizing your terminal, opening tmux panes, having multiple small windows, etc.
 
