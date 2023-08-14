@@ -73,12 +73,6 @@ _[GIF demo](https://i.imgur.com/zYhBx0U.gif)_
 ```lua
 require("no-neck-pain").setup({
     buffers = {
-        backgroundColor = "#2a273f",
-        textColor = "#ffffff",
-    },
-})
-require("no-neck-pain").setup({
-    buffers = {
         scratchPad = {
             -- set to `false` to
             -- disable auto-saving
@@ -97,6 +91,36 @@ require("no-neck-pain").setup({
 </td><td align="center" width="600px">
 
 <img width="1280" alt="Screenshot 2023-01-14 at 22 47 26" src="https://user-images.githubusercontent.com/20689156/212498498-06c9eb57-8521-4792-86d4-f057e99607e8.png">
+
+</td></tr></tbody></table>
+
+</div>
+
+***
+
+### Hide end of buffers (eob) characters in side buffers
+
+> 💡 The plugin doesn't override default theme options, so it's intentional to see eob characters (nvim defaults to `~`) if it's enabled in your current theme.
+
+<div align="center">
+
+<table width="100%"><tbody><tr><td width="400px" valign="center">
+
+#### Snippet
+
+```lua
+require("no-neck-pain").setup({
+    buffers = {
+        wo = {
+            fillchars = "eob: ",
+        },
+    },
+})
+```
+
+</td><td align="center" width="600px">
+
+<img width="1280" alt="Screenshot 2023-01-14 at 22 47 26" src="https://user-images.githubusercontent.com/24460484/260330733-784ea022-065b-4fc8-835c-4487601db8a2.png">
 
 </td></tr></tbody></table>
 
