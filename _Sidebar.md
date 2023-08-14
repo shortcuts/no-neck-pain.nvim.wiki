@@ -5,6 +5,7 @@
     - [Single side padding](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#single-side-padding)
       - [Left padding only](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#left-padding-only)
       - [Right padding only](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#right-padding-only)
+    - [Hide end of buffers (eob) characters in side buffers](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#hide-end-of-buffers-eob-characters-in-side-buffers)
     - [Side buffer as scratch pad](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#side-buffer-as-scratch-pad)
     - [Custom background color](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#custom-background-color)
       - [Common to both buffers](https://github.com/shortcuts/no-neck-pain.nvim/wiki/Showcase#common-to-both-buffers)
